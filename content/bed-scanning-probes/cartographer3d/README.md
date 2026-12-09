@@ -14,6 +14,9 @@
 This guide covers installing Cartographer3D on your Qidi Plus 4.
 It is written for 1.7 firmware version, though by following this guide you should be able to adjust it to earlier versions.
 
+> [!TIP]
+> Running [FreeDi](https://github.com/Phil1988/FreeDi) with mainline Klipper? See [Cartographer on FreeDi](./freedi-mainline.md) instead.
+
 ***
 
 # Hardware

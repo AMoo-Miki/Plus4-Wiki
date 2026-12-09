@@ -22,6 +22,8 @@ of the Qidi Plus4 3D printer.
 > Qidi's 1.7.0 and later updates introduced breaking changes that crash klipper if you have cartographer probe installed. Read the updated cartographer guide below to learn more.
 ### [Adding Cartographer](./content/bed-scanning-probes/cartographer3d)
 
+### [Adding Cartographer on FreeDi (mainline Klipper)](./content/bed-scanning-probes/cartographer3d/freedi-mainline.md)
+
 ### [Modular Tool-Head Mod](./content/modular-toolhead/README.md)
 
 ### [Conditional purging and pei wiping to address the cracking of nozzles with ceramic heat-breaks](./content/conditional_purging_and_wiping/README.md)
